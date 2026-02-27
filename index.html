@@ -31,7 +31,8 @@
     <div class="container">
         <div class="card">
             <h2>Introduction</h2>
-            <p>Xuratulayni est une application islamique en langue wolof proposant des contenus religieux, des horaires de prière, des naafilay du Ramadan et des récitations coraniques. Nous prenons la protection de vos données personnelles très au sérieux. Cette politique de confidentialité explique quelles données sont collectées et comment elles sont utilisées.</p>
+            <p>Xuratulayni est une application islamique de référence en langue wolof. Elle couvre un large ensemble de rubriques religieuses : la purification (jàpp, tiim, sobe, siw), les prières (julli, jumaa, 'iid, janâza), le jeûne (koor), la zakat, le pèlerinage (aj Màkka), les naafilay du Ramadan, les invocations, les sourates coraniques et bien d'autres sujets islamiques.</p>
+            <p>Nous prenons la protection de vos données personnelles très au sérieux. Cette politique de confidentialité explique quelles données sont collectées, pourquoi et comment elles sont utilisées.</p>
         </div>
 
         <div class="card">
@@ -40,34 +41,38 @@
             <h3>Données de localisation</h3>
             <p>L'application peut accéder à votre position géographique uniquement pour :</p>
             <ul>
-                <li>Calculer les horaires de prière selon votre emplacement</li>
-                <li>Déterminer la direction de la Qibla (Kaaba)</li>
+                <li>Calculer les horaires de prière selon votre emplacement (via le package <em>adhan</em>)</li>
+                <li>Déterminer la direction de la Qibla (boussole islamique)</li>
             </ul>
-            <p>Votre position n'est jamais envoyée à nos serveurs ni partagée avec des tiers. Elle est utilisée localement sur votre appareil. En l'absence de localisation, la ville de Dakar est utilisée par défaut.</p>
+            <p>Votre position est utilisée localement sur votre appareil et n'est jamais envoyée à nos serveurs. En l'absence de permission de localisation, la ville de Dakar (Sénégal) est utilisée par défaut.</p>
 
             <h3>Notifications locales</h3>
-            <p>L'application peut programmer des notifications locales pour les naafilay du Ramadan. Ces notifications sont gérées entièrement sur votre appareil et ne nécessitent aucune transmission de données vers un serveur.</p>
+            <p>L'application peut programmer des rappels locaux pour les naafilay des 30 nuits du Ramadan. Ces notifications sont gérées entièrement sur votre appareil (sans connexion internet) et peuvent être activées ou désactivées à tout moment depuis l'application.</p>
+
+            <h3>Notifications push (Firebase)</h3>
+            <p>L'application utilise Firebase Cloud Messaging pour recevoir des notifications push envoyées par le développeur (annonces, mises à jour). Un identifiant de notification généré par Firebase est utilisé à cet effet.</p>
 
             <h3>Données stockées localement</h3>
             <p>Les données suivantes sont stockées exclusivement sur votre appareil :</p>
             <ul>
                 <li>Vos préférences et paramètres de l'application</li>
-                <li>Le cache des contenus pour une utilisation hors-ligne</li>
+                <li>Les fichiers téléchargés via le gestionnaire de fichiers intégré</li>
             </ul>
             <p>Aucune de ces données n'est envoyée à un serveur externe.</p>
         </div>
 
         <div class="card">
             <h2>Publicités</h2>
-            <p>L'application utilise Google AdMob pour afficher des bannières publicitaires. Google AdMob peut collecter certaines informations telles que l'identifiant publicitaire de votre appareil, conformément à la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</p>
-            <p>Vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des annonces dans les paramètres de votre appareil Android (Paramètres > Google > Annonces).</p>
+            <p>L'application utilise <strong>Google AdMob</strong> pour afficher des bannières publicitaires. Google AdMob peut collecter certaines informations telles que l'identifiant publicitaire de votre appareil, conformément à la <a href="https://policies.google.com/privacy">politique de confidentialité de Google</a>.</p>
+            <p>Vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des annonces dans les paramètres Android : <em>Paramètres > Google > Annonces</em>.</p>
         </div>
 
         <div class="card">
             <h2>Services Firebase</h2>
-            <p>L'application utilise les services Firebase de Google :</p>
+            <p>L'application intègre les services Firebase suivants de Google :</p>
             <ul>
-                <li><strong>Firebase Cloud Messaging</strong> — envoi de notifications push</li>
+                <li><strong>Firebase Core</strong> — initialisation de la plateforme Firebase</li>
+                <li><strong>Firebase Cloud Messaging</strong> — réception de notifications push</li>
                 <li><strong>Firebase Analytics</strong> — statistiques d'utilisation anonymisées</li>
                 <li><strong>Firebase In-App Messaging</strong> — messages contextuels dans l'application</li>
             </ul>
@@ -75,8 +80,19 @@
         </div>
 
         <div class="card">
+            <h2>Permissions utilisées</h2>
+            <p>L'application demande les permissions suivantes :</p>
+            <ul>
+                <li><strong>Localisation</strong> — pour les horaires de prière et la direction de la Qibla</li>
+                <li><strong>Notifications</strong> — pour les rappels des naafilay du Ramadan et les notifications push</li>
+                <li><strong>Accès au stockage</strong> — pour la gestion des fichiers téléchargés</li>
+                <li><strong>Démarrage automatique</strong> — pour reprogrammer les notifications après redémarrage</li>
+            </ul>
+        </div>
+
+        <div class="card">
             <h2>Sécurité</h2>
-            <p>Toutes les communications avec les services externes sont effectuées via HTTPS. Les données stockées localement sur votre appareil sont protégées par les mécanismes de sécurité du système d'exploitation Android.</p>
+            <p>Toutes les communications avec les services externes (Firebase, AdMob) sont effectuées via HTTPS. Les données stockées localement sur votre appareil sont protégées par les mécanismes de sécurité du système d'exploitation Android.</p>
         </div>
 
         <div class="card">
